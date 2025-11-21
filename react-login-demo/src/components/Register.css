@@ -1,0 +1,232 @@
+/* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Fondo y layout vertical */
+  .contenedor-registro {
+    background-image: url('/registro.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
+  
+  /* Navegador superior */
+  .navbar {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0.75rem 2rem;
+    z-index: 10;
+  }
+  
+  .navbar::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 5%;
+    width: 90%;
+    height: 1px;
+    background: rgba(255, 255, 255, 0.3);
+  }
+  
+  /* Logo alineado a la izquierda */
+  .logo {
+    position: absolute;
+    left: 2rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo-image {
+    height: 60px;
+    width: auto;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+  }
+  
+  .logo-image:hover {
+    opacity: 0.8;
+  }
+  
+  /* Buscador centrado */
+  .search-container {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .search-icon {
+    position: absolute;
+    left: 1rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    width: 22px;
+    height: 22px;
+    opacity: 0.9;
+    z-index: 1;
+  }
+  
+  .search-input {
+    width: 100%;
+    padding: 0.75rem 1rem 0.75rem 3rem;
+    border-radius: 50px;
+    border: none;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s ease;
+    text-align: left;
+  }
+  
+  .search-input::placeholder {
+    color: rgba(255, 255, 255, 0.8);
+  }
+  
+  .search-input:focus {
+    background: rgba(255, 255, 255, 0.35);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Enlace a Home alineado a la derecha */
+  .nav-home {
+    position: absolute;
+    right: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .nav-home a {
+    color: white;
+    font-weight: 600;
+    font-size: 1.2rem;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+  }
+  
+  .nav-home a:hover {
+    opacity: 0.8;
+  }
+  
+  /* Formulario centrado */
+  .registro-form-wrapper {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+  }
+  
+  /* Formulario */
+  form {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background-color: #f0f5f8;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+  }
+  
+  /* Título 
+  h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #7f969b;
+    font-size: 32px;
+    font-family: 'Times New Roman', Times, serif;
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  font-family: "Cormorant", sans-serif;
+  letter-spacing: -.96px;
+  color: #2b2b2b;
+  line-height: 1.16em;
+  }*/
+  
+  /* Etiquetas */
+  label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Campos de entrada */
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+  }
+  
+  /* Botón */
+  button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 12px;
+    background-color: #c9d8dd;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+  }
+  
+  /*button:hover {
+    background-color: #7f969b;
+    color: white;
+  }*/
+  
+  /* Mensajes */
+  p {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 500;
+    color: black;
+  }
+  
+  .success {
+    color: green;
+    font-size: 14px;
+    font-weight: 600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .error {
+    color: rgb(185, 37, 37);
+    font-size: 14px;
+    margin-top: 5px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Enlace a login */
+  .enlace-login {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: 500;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .enlace-login a {
+    color: black;
+    text-decoration: none;
+  }
+  
+  /*.enlace-login a:hover {
+    color: #7f969b;
+    text-decoration: underline;
+  }*/
